@@ -9,3 +9,4 @@ This page is intended to be of utility for all developers who are looking web ma
 * [Agenziauscite.Openstreetmap.it](http://agenziauscite.openstreetmap.it/compare.html)
 * [Mappo](https://github.com/mstn/Mappo)
 * [UnGiro.it](http://ungiro.it/percorsi/ciclomuro-street-art-bike-tour.htm)
+* [OpenBeerMap](http://openbeermap.github.io/)
