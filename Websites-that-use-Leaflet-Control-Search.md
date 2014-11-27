@@ -11,3 +11,4 @@ This page is intended to be of utility for all developers who are looking web ma
 * [UnGiro.it](http://ungiro.it/percorsi/ciclomuro-street-art-bike-tour.htm)
 * [OpenBeerMap](http://openbeermap.github.io/)
 * [Spatial statistics for the city of Tampere, Finland](https://github.com/ernoma/GeoStatTampere)
+* [**kgis.be** : My personal website as a freelance GIS consultant](http://kgis.be/)
