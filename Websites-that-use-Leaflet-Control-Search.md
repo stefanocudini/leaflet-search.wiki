@@ -13,4 +13,4 @@ This page is intended to be of utility for all developers who are looking web ma
 * [Spatial statistics for the city of Tampere, Finland](https://github.com/ernoma/GeoStatTampere)
 * [BALIMIO Bali photo guide](http://balimio.com/map)
 * [Flask Admin](https://github.com/flask-admin/flask-admin)
-
+* [LIVE-Map LiF:YO](http://lif-tools.com/)
