@@ -14,3 +14,4 @@ This page is intended to be of utility for all developers who are looking web ma
 * [BALIMIO Bali photo guide](http://balimio.com/map)
 * [Flask Admin](https://github.com/flask-admin/flask-admin)
 * [LIVE-Map LiF:YO](http://lif-tools.com/)
+* [OpenTrailMap](http://michaelskaug.com/projects/OpenTrailMap/)
