@@ -16,4 +16,4 @@ This page is intended to be of utility for all developers who are looking web ma
 * [LIVE-Map LiF:YO](http://lif-tools.com/)
 * [OpenTrailMap](http://michaelskaug.com/projects/OpenTrailMap/)
 * [Rutas Morelia](https://www.rutasmorelia.com/)
-*[mapsnigeriainitiative](https://mapsnigeriainitiative.com/searchplaces/search.html)
+* [mapsnigeriainitiative](https://mapsnigeriainitiative.com/searchplaces/search.html)
