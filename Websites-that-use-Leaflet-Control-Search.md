@@ -17,3 +17,4 @@ This page is intended to be of utility for all developers who are looking web ma
 * [OpenTrailMap](http://michaelskaug.com/projects/OpenTrailMap/)
 * [Rutas Morelia](https://www.rutasmorelia.com/)
 * [mapsnigeriainitiative](https://mapsnigeriainitiative.com/searchplaces/search.html)
+* [EDSM - Galactic Map](https://www.edsm.net/en/galactic-mapping)
