@@ -7,7 +7,7 @@ This page is intended to be of utility for all developers who are looking web ma
 ## List of online websites:
 * [Leaflet Control Search (Official demos)](http://labs.easyblog.it/maps/leaflet-search/)
 * [Agenziauscite.Openstreetmap.it](http://agenziauscite.openstreetmap.it/compare.html)
-* [Mappo](https://github.com/mstn/Mappo)
+* [Modern Leaflet Toolbar](https://getbounds.com/blog/a-modern-leaflet-toolbar/)
 * [UnGiro.it](http://ungiro.it/percorsi/ciclomuro-street-art-bike-tour.htm)
 * [OpenBeerMap](http://openbeermap.github.io/)
 * [Spatial statistics for the city of Tampere, Finland](https://github.com/ernoma/GeoStatTampere)
