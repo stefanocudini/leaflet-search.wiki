@@ -9,6 +9,7 @@ This page is intended to be of utility for all developers who are looking web ma
 * [OpenTopoMap](https://opentopomap.org/)
 * [MapOSMatic](https://maposmatic.osm-baustelle.de/new/)
 * [BodabodaOnline](https://bodabodaonline.com)
+* [Falesia.it](https://www.falesia.it/it/map/169729/260158/2/FAL/title=Mondo.html)
 * [Leaflet Control Search (Official demos)](http://labs.easyblog.it/maps/leaflet-search/)
 * [FAO - Crowd Prices - Real time Price monitoring system](http://fenixapps2.fao.org/crowddata/)
 * [Parkowanie Gliwice](http://parkowaniegliwice.pl/lista-parkomatow/)
